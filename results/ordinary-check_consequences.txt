@@ -1,0 +1,4 @@
+Band 1–2 M_Pl: lower bound 0.642954967049, full cost 0.712388138111, ceiling 0.375.
+Band 1–3 M_Pl: lower bound 1.333212820594, full cost 1.558495477536, ceiling 1.
+Logarithmic Weyl coefficient 0.003219058439, integrated finite part -0.006377127855, pole shift 0.010088867934, reconstructed finite part 0.003711740079.
+Scalar continuum zero (control channel): 273.567026331272 M_Pl.

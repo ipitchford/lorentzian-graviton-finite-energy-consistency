@@ -1,0 +1,49 @@
+# SPDX-License-Identifier: MIT
+name: Replay
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+jobs:
+  replay:
+    name: Manifest; all checks in ordinary and -O mode; exact certificate comparison; negative controls
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check MANIFEST.sha256
+        run: sha256sum -c MANIFEST.sha256
+      - name: Install pinned packages
+        run: python3 -m pip install --quiet -r requirements.txt
+      - name: Run all checks from a fresh copy (16 expected outcomes, including the certificate's deliberate failure in both modes)
+        run: |
+          set -e
+          D="$RUNNER_TEMP/pkg"; mkdir -p "$D"; cp -R checks results "$D/"; cd "$D"
+          python3 -I -c 'import sys, platform; print("Python", platform.python_version(), platform.platform())'
+          python3 -B checks/run_checks.py --out "$D/out"
+          python3 -I -B -c 'import json,sys; s=json.load(open(sys.argv[1])); r=s["checks"]; print(len(r), "outcomes"); sys.exit(0 if len(r)==16 and all(c["expected_outcome_met"] for c in r) else 1)' "$D/out/summary.json"
+      - name: Exact certificate output must equal results/ordinary-certify_band.txt
+        run: cmp "$RUNNER_TEMP/pkg/out/ordinary-certify_band.txt" results/ordinary-certify_band.txt
+      - name: Floating-point diagnostics (informational; accepted through the checks' own tolerances)
+        run: |
+          for f in results/ordinary-*.txt; do
+            if cmp -s "$f" "$RUNNER_TEMP/pkg/out/$(basename "$f")"; then echo "identical: $f"; else echo "differs in digits or timing (tolerance-checked): $f"; fi
+          done
+      - name: Negative controls (the comparator must reject a changed certificate; a sabotaged band bound must fail under -O)
+        run: |
+          set -e
+          D="$RUNNER_TEMP/neg"; mkdir -p "$D"
+          sed 's/"1.558342274"/"1.558342275"/' results/ordinary-certify_band.txt > "$D/bad.txt"
+          ! cmp -s results/ordinary-certify_band.txt "$D/bad.txt"
+          if cmp -s "$D/bad.txt" "$RUNNER_TEMP/pkg/out/ordinary-certify_band.txt"; then echo "comparator accepted a changed certificate"; exit 1; fi
+          if python3 -B -O checks/certify_band.py --negative-control > "$D/neg.out" 2>&1; then echo "negative control accepted"; exit 1; fi
+          grep -q "band exceeds specified pole capacity" "$D/neg.out"; echo "negative controls fired"
+      - name: Working tree unchanged
+        run: test -z "$(git status --porcelain)"

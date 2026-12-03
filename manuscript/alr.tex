@@ -1,0 +1,85 @@
+\section{A finite-scale test of a published graviton flow}
+\label{sec:alr}
+Assant, Litim and Reichert (ALR) give enough information to repeat the calculation for one of their coupled systems without fitting their plots. We use the transverse-traceless (TT) spin-two coefficient in their on-shell scheme (iii), at zero spatial momentum. We cite the PDF equation numbers in arXiv:2606.19321v1 \cite{alr}. Their equations (5), (6) and (9) give the unsubtracted propagator, its discontinuity and its massless residue. Their equations (65) and (70)--(74) set both running graviton masses to the regulator scale $q$, the anomalous dimensions to zero, and the TT normalisation to $Z=1.6$. In our units,
+\[
+ M_{\rm Pl}=G_N^{-1/2},\qquad g_*=380\pi/1017,\qquad
+ a=g_*M_{\rm Pl}^2,\qquad g(q)=g_*q^2/(q^2+a).
+\]
+Here $Z$ is the wave function normalisation in ALR, so the massless pole has residue $1/Z$. The authors choose the constant $Z$ to give the spectrum unit total mass.
+
+\paragraph{Recovering the absorptive part.}
+Write $B(s)=-\Im\Gamma^{(2)}_{0,\rm TT}(-s-i0)$ for $s>0$. ALR equation (29) integrates the absorptive flow downward to $q=0$. At each $q$, the tadpole and local subtraction terms are real. In the graviton and ghost contributions of their equation (B1), put $y=p^2/q^2$. Both cuts multiply the same function
+\[
+ L(y)=\frac{\operatorname{artanh}\!\bigl(\sqrt y/\sqrt{y+4}\bigr)}
+ {\sqrt y\sqrt{y+4}} .
+\]
+Their sum has non-polynomial part
+\[
+ \frac{2g(q)Zq^2}{3\pi}
+ \bigl[(11y^2-8y+56)-6(y^2+8y+20)\bigr]L(y).
+\]
+The minus sign is the ghost contribution. ALR write (B1) in a common internal field normalisation. Constant rescalings of the modes in their metric split (14) cancel between each pair of internal field factors and its propagator. A regulator insertion $Z_i q^2$ supplies the compensating factor on a doubled line. The two external TT legs supply $Z$. Equivalently, one may compute with normalised internal fields and rescale the external TT correlator at the end. The scalar choice $Z_0=0.36$ in (74) does not multiply the external TT legs. Explicitly, two vertices, three internal propagators and a regulator insertion supply $Z Z_i Z_j$, $Z_i^{-2}Z_j^{-1}$ and $Z_i$, respectively. Their product is $Z$. The real regulator $Zq^2$ contributes no imaginary part.
+
+For $t=s/q^2>4$, $\Im L(-t-i0)=\pi/(2\sqrt{t(t-4)})$; it vanishes below threshold. With $P(w)=5+56w-64w^2$ we obtain
+\begin{equation}
+ B(s)=\frac{Zs}{3}\int_0^{\sqrt{s}/2}\frac{dq}{q}\,
+       g(q)\frac{P(q^2/s)}{\sqrt{1-4q^2/s}} .
+ \label{eq:alrcut}
+\end{equation}
+Both loop diagrams are included here, within ALR's published approximation for their internal lines and vertices. The integrand is positive since $0\le q^2/s\le 1/4$ and $P\ge5$ there. The finite upper integration limit comes from the Lorentzian two-particle threshold. At low $s$, replacing $g(q)$ by $G_N q^2$ gives $B(s)\sim 61ZG_Ns^2/60$. Thus their convention $\rho=2\Im G$ gives $\rho_{\rm cont}(0)=61G_N/(30Z)$, in agreement with their independent one-loop infrared check (41). This checks the relative ghost coefficient, the sign of the continuation and the external field factor.
+
+\paragraph{The finite-frequency bound.}
+Put $d=1-v^2$, $K(v)=P(d/4)=15-6v^2-4v^4$, and $u=S/(4a)$. The substitution $v=\sqrt{1-4q^2/s}$ in \eqref{eq:alrcut} gives $B(s)/s^2=(Zg_*/3)\int_0^1K(v)/(4a+sd)\,dv$. Integrating the non-negative kernel in either order gives
+\begin{equation}
+ C(S):=\frac{1}{\pi}\int_0^S\frac{B(s)}{s^2}\,ds
+   = \frac{Zg_*}{3\pi}\int_0^1\frac{K(v)}{d}\log(1+ud)\,dv .
+ \label{eq:alrcost}
+\end{equation}
+We use $C=I$ and $B=b$ of Proposition~\ref{prop:budget} for this particular flow. The integral increases strictly. Its small-$S$ slope is $61ZG_N/(60\pi)$. Large $s$ in \eqref{eq:alrcut} yields $B(s)\sim(5Zg_*/6)s\log(s/a)$: the constant part $5$ of $P$ produces the logarithm and the remainder gives $O(s)$. For the finite-scale test no extrapolation to this asymptotic law is needed.
+
+Unit spectral mass would require $C(S)\le Z-1$ for every $S$. With $Z=1.6$, equality occurs at $\sqrt{S}/M_{\rm Pl}=1.12641318\ldots$; already at $1.2M_{\rm Pl}$ the value $0.67344$ exceeds $0.6$. Varying the rounded input $Z$ over $[1.55,1.65]$ moves the crossing to $[1.0930,1.1572]M_{\rm Pl}$. Even without a specified total mass, the massless pole requires $C(S)\le Z$. This weaker ceiling is reached at $1.98366336\ldots M_{\rm Pl}$ independently of $Z$. Each equality saturates its bound; every larger endpoint violates it. These figures denote energies for the displayed approximation, with the unreduced Planck mass; they have no associated measurement precision.
+
+The violation also admits a bound that can be checked without finding a root or integrating down to zero frequency. Define $D(E)=C(E^2)/Z$. Since $0\le d\le1$ and $\int_0^1K(v)\,dv=61/5$, the slope of $D$ with respect to $S=E^2$ is at least $61g_*/[15\pi(4a+S)]$. Integrating from $E_1^2$ to $E_2^2$ gives
+\begin{equation}
+ D(E_2)-D(E_1)\ \geq\ \frac{61g_*}{15\pi}
+       \log\!\frac{4a+E_2^2}{4a+E_1^2}.\label{eq:finitecertificate}
+\end{equation}
+On $[M_{\rm Pl},3M_{\rm Pl}]$ the right-hand side is $1.33321\ldots$, whereas the pole alone allows at most $1$ on the entire positive axis. On $[M_{\rm Pl},2M_{\rm Pl}]$ the analytic lower bound is $0.64295\ldots$, already above the $0.375$ allowed by unit total weight. These are finite-band contradictions using only positive integrands.
+
+The larger-band cost can also be enclosed without floating-point quadrature. In units $M_{\rm Pl}=1$, write it as
+\[
+ D(3)-D(1)=\frac{380}{3051}\int_0^1K(v)
+   \int_1^9\frac{ds}{1520\pi/1017+s(1-v^2)}\,dv.
+\]
+The accompanying rational checker partitions $[0,1]$ into 8192 equal cells, bounds each positive factor by its separate endpoint extrema, and encloses the logarithms by a convergent series with a bounded remainder. It gives
+\[
+ 1.558342274 < D(3)-D(1) < 1.558648699.
+\]
+Direct quadrature gives $1.55849548\ldots$ within this enclosure. Preserving the pole residue therefore requires a decrease of more than $35.8\%$ in the integrated absorption on this band, even if total weight is unspecified. Preserving unit total weight requires more than $75.9\%$. These percentages also bound the relative weighted absolute change. For fixed finite $M$, Proposition~\ref{prop:repair} shows that the exact excess over the available bound is attainable within the class of positive two-point functions. It does not show that an improved vertex or flow realises that change.
+
+Only flow scales $q\le\sqrt{S}/2$ enter this finite-window calculation. Truncating the upper flow scale at $\Lambda$ therefore leaves its value unchanged for $S\le4\Lambda^2$, provided the initial inverse has zero discontinuity on that interval, as in ALR (29). A nonzero initial absorptive part changes $C$ by its own weighted integral. A lower bound measured on the \emph{complete} absorptive part through $S$ cannot be repaired by adding positive inverse spectral weight above $S$. Changes to the computed discontinuity on the tested interval can change the conclusion.
+
+\paragraph{Changing the running coupling.}
+The obstruction persists across a larger family of flows than the one in Eq.~(73) of ALR. Keep the on-shell momentum kernels and let $g(q)\ge0$ be any running coupling for which the integrals exist. If $m_g=\int_{q_1}^{q_2}g(q)\,dq/q>0$ on a finite interval with $0<q_1<q_2$, then for all $s>4q_2^2$, Eq.~\eqref{eq:alrcut} implies $B(s)/s\ge5Zm_g/3$. The interval $[4q_2^2,S]$ alone contributes at least $(5Zm_g/3\pi)\log[S/(4q_2^2)]$. This diverges as $S\to\infty$, even for a coupling that vanishes identically above $q_2$. Thus no change to the trajectory of a nonnegative running coupling that is not almost everywhere zero can alone restore a positive unsubtracted propagator with the stated pole. The argument uses the sign and external-momentum dependence of the on-shell loop kernels and the zero absorptive initial condition. A different vertex momentum dependence or additional contributions to the net cut can evade it.
+
+\paragraph{Where the subtracted inverse fails.}
+ALR's twice-subtracted relation (30), applied at the massless pole with $\Gamma(0)=0$ and $\Gamma'(0)=Z$, selects
+\begin{align}
+ \Gamma(z)&=Zz-z^2\int_0^\infty\frac{B(s)}{\pi s^2(s+z)}\,ds
+            =Zz[1-H(z)],\nonumber\\
+ H(z)&=\frac{g_*}{3\pi}\int_0^1\frac{K(v)}{d}
+           \psi\!\left(\frac{zd}{4a}\right)dv,\qquad
+ \psi(t)=\frac{t\log t}{t-1},\quad \psi(1)=1 .
+ \label{eq:alrH}
+\end{align}
+The same result follows directly from the spacelike loop, providing a check on the analytic continuation. For $y>0$,
+\[
+ L(y)=\frac14\int_0^1\frac{dv}{1+cy},\qquad c=(1-v^2)/4 .
+\]
+Write $A(y)=(5y^2-56y-64)L(y)$. Subtracting its constant and linear terms algebraically gives $A(y)-A(0)-yA'(0)=(y^2/4)\int K(v)/(1+cy)\,dv$. Inserting this in the downward flow for $\Gamma(x)-\Gamma(0)-x\Gamma'(0)$ and integrating $q$ gives \eqref{eq:alrH}. In particular, the same spacelike zero follows with either calculation for this subtracted kernel. The spectral derivation of the second line follows by integrating $z/[(s+z)(s+4a/d)]$ over positive $s$, and the logarithm takes its principal branch. For positive real $x$, $H(x)$ rises strictly from zero to infinity. The intermediate value theorem therefore gives a unique positive zero $x_L$ of $\Gamma$ apart from $0$. It is simple, and
+\[
+ \sqrt{x_L}/M_{\rm Pl}=1.24959441\ldots,\qquad
+ \mathop{\rm Res}_{z=x_L}\frac1{\Gamma(z)}
+ =-\frac{1}{Z x_LH'(x_L)}=-\frac{1.58372741\ldots}{Z}.
+\]
+This pole is spacelike and has negative residue. For $Z=1.6$ its residue is $-0.98983$ to five decimal places. In the open upper half-plane, the integral of $z/(s+z)$ defining $H$ has strictly positive imaginary part. Conjugation gives the corresponding statement below the real axis. Hence this completion has no other zeros off the real axis, and the nonzero discontinuity $B$ excludes zeros on the interior of the cut. The pole belongs to the specified subtracted inverse. Cutting it out and reconstructing a propagator from its timelike density computes a different analytic function.

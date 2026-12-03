@@ -1,0 +1,11 @@
+Source kernel branch, two-diagram integration, low-energy cut cumulative integral and direct spacelike flow checks passed.
+g* = 1.173849762403
+Unit-weight cut bound: s/M_Pl^2 = 1.268806661069, sqrt(s)/M_Pl = 1.126413183991
+Residue-only cut bound: s/M_Pl^2 = 3.934920309683, sqrt(s)/M_Pl = 1.983663355936
+Spacelike pole: z/M_Pl^2 = 1.561486185169, sqrt(z)/M_Pl = 1.249594408266
+Minus pole residue in units of the massless residue = 1.583727413975
+Pole residue in source normalisation Z=1.6 = -0.989829633734
+Cut cost through 1.2 M_Pl = 0.673439983460
+Z=1.55, unit-mass cut crossing at 1.0930475549 M_Pl
+Z=1.60, unit-mass cut crossing at 1.1264131840 M_Pl
+Z=1.65, unit-mass cut crossing at 1.1571539090 M_Pl

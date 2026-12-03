@@ -1,0 +1,18 @@
+Python 3.13.5, NumPy 2.4.4, SciPy 1.17.1
+G_N=1, Z_TT=1. The timelike continuum is integrated before comparison.
+Gaussian order 24, timelike log switch u=45
+  continuum mass            0.5837274139748714, u>switch 0.00250868559, estimated outer quadrature error 6.7e-15
+  continuum Stieltjes(x=1)  0.1740420039439368, u>switch 5.74496175e-25, estimated outer quadrature error 2.1e-15
+  absolute analytic outer-tail replacement and omission bound 1.97e-17
+Gaussian order 44, timelike log switch u=50
+  continuum mass            0.5837274139748561, u>switch 0.00207565136, estimated outer quadrature error 6.7e-15
+  continuum Stieltjes(x=1)  0.1740420039439272, u>switch 2.92488569e-27, estimated outer quadrature error 2.1e-15
+  absolute analytic outer-tail replacement and omission bound 1.59e-19
+Gaussian order 64, timelike log switch u=55
+  continuum mass            0.5837274139748581, u>switch 0.00174604303, estimated outer quadrature error 6.7e-15
+  continuum Stieltjes(x=1)  0.1740420039439257, u>switch 1.52569167e-29, estimated outer quadrature error 2.1e-15
+  absolute analytic outer-tail replacement and omission bound 1.56e-21
+Positive cut plus pole mass: 1.5837274139748581; expected 1.5837274139748574, difference 6.66e-16
+Positive cut plus pole Stieltjes(x=1): 1.1740420039439257; expected 1.1740420039439263, difference -6.66e-16
+At reported Z_TT=1.6 the positive mass is 0.989829633734286.
+At x=1 the full 1/F is 3.994641077985138, excess over positive transform 2.820599074041213 in Z_TT=1 units.

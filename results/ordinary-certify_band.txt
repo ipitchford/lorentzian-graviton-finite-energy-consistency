@@ -1,0 +1,25 @@
+{
+  "method": "rational rectangle enclosure with outward dyadic rounding",
+  "cells": 8192,
+  "precision_bits": 80,
+  "log_terms": 40,
+  "cost_lower_exact": "11771577479402533179886054776545/7553910119719390437434456014848",
+  "cost_upper_exact": "2943473043680697120717101943325/1888477529929847609358614003712",
+  "cost_decimal_outward": [
+    "1.558342274",
+    "1.558648699"
+  ],
+  "pole_only_reduction_decimal_outward": [
+    "0.358292452",
+    "0.358418609"
+  ],
+  "unit_mass_reduction_decimal_outward": [
+    "0.759359669",
+    "0.759406979"
+  ],
+  "certified": [
+    "cost > 1",
+    "pole-only reduction > 35.8%",
+    "unit-mass reduction > 75.9%"
+  ]
+}

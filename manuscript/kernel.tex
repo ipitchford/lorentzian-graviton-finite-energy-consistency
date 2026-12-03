@@ -1,0 +1,23 @@
+\section{Normalisation of the PRW pole-input calculation}
+\label{sec:pole-calculation}
+All PRW equation numbers in this appendix refer to arXiv:2507.22169v1 \cite{prw}. That preprint prints $\partial_{\omega^2}\rho^{(2)}=\operatorname{Im}G^2$ in (27b), and $\partial_{\omega^2}\rho^{(2)}=2\operatorname{Im}G^2$ in (C10). The following comparison concerns equal unit-residue pole inputs at zero cutoff, with the ghost term kept as printed in (C3).
+
+Put $r=k'^2/\Omega^2\in[0,1/4]$. Removing the common factor $g(k')\Omega^2/\sqrt{1-4r}$, (C4)--(C6) give the graviton numerator $(11+8r+56r^2)/6$, while (C3) gives $-2(1-8r+20r^2)$. Their literal sum and the sum with twice the graviton regulator-line contribution are, respectively,
+\[
+ K_1(r)=\frac{-1+104r-184r^2}{6},\qquad
+ K_2(r)=\frac{5+56r-64r^2}{3}.
+\]
+The second choice implements the relative factor two printed in (C10) versus (27b). For the running coupling (25), let $q=\Omega^2/(4g_*M_{\rm Pl}^2)$ and $t=\sqrt{1-4r}$. The corresponding integrated expressions are
+\[
+ I_j(\Omega)=g_*\Omega^2\int_0^1
+ \frac{P_j(t)}{1+1/q-t^2}\,dt,\qquad
+ P_1(t)=\frac94-\frac{t^2}{2}-\frac{23t^4}{12},\quad
+ P_2(t)=5-2t^2-\frac43t^4.
+\]
+Since $\int_0^1P_1\,dt=17/10$ and $\int_0^1P_2\,dt=61/15$, the infrared continuum magnitudes from (28), $2|I_j|/\Omega^4$, tend to $17G_N/20$ and $61G_N/30$. Only the second matches the magnitude stated in (33a,b). This comparison is independent of an overall flow-sign convention.
+
+Moreover, $K_2(r)-5/3=8r(7-8r)/3\ge0$. With the orientation giving positive infrared absorption, the doubled reading therefore has no continuum sign change at any frequency. Its kernel is ALR's on-shell kernel divided by three, and $P_2(1)=5/3$ gives the inverse absorption
+\[
+ B_2(s)=\frac{5g_*}{6}s\log\!\frac{s}{g_*M_{\rm Pl}^2}+O(s),\qquad s\to\infty.
+\]
+These are consequences of the two printed normalisations. They do not determine the normalisation used in PRW's numerical implementation or the effect of continuum feedback in its converged iteration.

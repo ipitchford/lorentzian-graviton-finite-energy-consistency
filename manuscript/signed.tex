@@ -1,0 +1,41 @@
+\section{A timelike test for signed spectral measures}
+\label{sec:signed}
+This appendix gives a timelike consistency test that permits negative spectral weight. Gauge-fixed two-point functions can have spectral densities of either sign. A finite signed density still constrains the size of the propagator on timelike momentum intervals. The following argument applies to the logarithmic tails used in the two graviton calculations. It requires no derivative bound on the density.
+
+\paragraph{Statement.}
+Let $\mu$ be a finite real signed measure on $[0,\infty)$, of total mass $M$, and put
+\[
+ G(z)=\int_{[0,\infty)}\frac{d\mu(t)}{z+t}.
+\]
+Assume that, above some threshold, $\mu$ has only a density $f$ with
+\[
+ f(s)\sim\frac{c}{sL(s)^p},\qquad L(s)=\log(s/s_0),\quad c\ne0,\quad p>1,\quad s_0>0.
+\]
+The asymptotic can hold up to a null set. Write $g(s)=G(-s-i0)$ and use the normalised norm $\|h\|_{2,S}^2=S^{-1}\int_S^{2S}|h(s)|^2\,ds$. Then
+\begin{equation}
+ \|s g(s)+M\|_{2,S}\longrightarrow 0.
+ \label{eq:signed-shell}
+\end{equation}
+If $M\ne0$, the absorptive part $b(s)=-\operatorname{Im}[1/g(s)]$ satisfies
+\begin{equation}
+ \frac{b(s)}{\pi c\,s/[M^2 L(s)^p]}\longrightarrow 1
+ \quad\text{in measure on }[S,2S]\text{ with respect to }ds/S.
+ \label{eq:signed-abs}
+\end{equation}
+Convergence in this statement means that the fraction of the interval on which the ratio differs from one by more than any fixed tolerance tends to zero. It allows exceptional timelike momenta.
+
+\paragraph{Proof.}
+For large $S$ the imaginary part is $\operatorname{Im} g(s)=\pi f(s)$ almost everywhere on the interval, so $s\operatorname{Im}g(s)=O(L(S)^{-p})$ there. Split the principal-value integral for the real part into $t<S/2$, $S/2\le t\le4S$, and $t>4S$. For the first part, $s/(t-s)\to-1$ uniformly in $s\in[S,2S]$ when $t$ stays in a fixed bounded set. On the remainder of $t<S/2$ its absolute value is at most two. The finite total variation of $\mu$ therefore implies uniform convergence of this part to $-M$. On $t>4S$, $|s/(t-s)|\le1$, so the third part tends uniformly to zero.
+
+For the middle part set $s=Sv$, $t=Su$, and $h_S(u)=S f(Su)\mathbf{1}_{[1/2,4]}(u)$. Its contribution to $s\operatorname{Re}g(s)$ is
+\[
+ v\,\operatorname{PV}\!\int_{\mathbb R}\frac{h_S(u)}{u-v}\,du,\qquad 1\le v\le2.
+\]
+Here $\|h_S\|_{L^2(\mathbb R)}=O(L(S)^{-p})$. The normalised Hilbert transform has Fourier multiplier $-i\,\mathrm{sgn}(\xi)$, so Plancherel bounds the displayed expression in $L^2([1,2])$ by $2\pi\|h_S\|_2$. This proves \eqref{eq:signed-shell}. If $M\ne0$, continuity of $w\mapsto |w|^{-2}$ at $-M$ gives $|sg(s)|^{-2}\to M^{-2}$ in measure. Substituting into $b(s)=\pi s^2 f(s)/|s g(s)|^2$ proves \eqref{eq:signed-abs}.
+
+\paragraph{The decoupled transverse-traceless mode.}
+The decoupled approximation of Assant, Litim and Reichert motivates a conditional application \cite[Sec.~IV.B.3, Eqs.~(42)--(45)]{alr}. Their appendix derives the inverse asymptotic at fixed positive lower flow scale $k$. The following incompatibility applies only if that asymptotic and the stated spectral tail and total weight describe the same renormalisation scale. It does not establish the required $k\to0$ limit.
+
+With $s=\lambda^2$, the measure in their spectral integral has density $f(s)=\rho_{\rm TT}(\sqrt{s})/(2\pi)$ on the continuum. Their reported tail has $p=2$. Their Eq.~(45) gives $M=1$ for the transverse-traceless mode, although the plotted decoupled density changes sign. An exact reciprocal of a finite signed spectral measure with these data must have $|b(s)|/s$ of order $L(s)^{-2}$ in the sense of \eqref{eq:signed-abs}. If their Eq.~(43) applies to that same object, its absorptive part proportional to $s$ and real part proportional to $s\log(s/s_0)$ are incompatible with this conclusion. The real-part comparison gives the same conditional contradiction: the stated inverse asymptotics imply $|s g(s)|\to0$, contrary to \eqref{eq:signed-shell}.
+
+The identification matters here. The authors specify $G_{\rm TT}=(\Gamma_{\rm TT}^{(2)}+R_{\rm TT})^{-1}$ following their Eq.~(16). Their appendix derives the large-frequency formula at a fixed lower flow scale $k$ with $\lambda\gg k$. Comparing at nonzero $k$ requires the spectral measure and its total weight at that same $k$. Applying the result at $k=0$ requires Eq.~(43) for that limiting object. A profile on a finite plotting interval does not determine either asymptotic. The decoupled scalar in their Eq.~(45) has $M=0$. In that case \eqref{eq:signed-shell} alone permits $sg(s)\to0$ in measure when its density hypotheses hold, and the reciprocal conclusion \eqref{eq:signed-abs} is unavailable.

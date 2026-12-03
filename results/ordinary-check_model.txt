@@ -1,0 +1,9 @@
+mpmath 1.3.0 precision 65
+r_L 0.4 M/Z 1.05277297673 x_L/s0 0.168717473152 maximum absolute residual 1.519e-64
+r_L 1.0 M/Z 1.3130352855 x_L/s0 1.38109784554 maximum absolute residual 7.834e-64
+r_L 2.0 M/Z 2.07462944146 x_L/s0 13.154116418 maximum absolute residual 3.798e-65
+r_L 4.0 M/Z 4.00268460161 x_L/s0 744.739580626 maximum absolute residual 3.798e-65
+r_L 1.26789331957 M/Z 1.486 x_L/s0 2.67638968109 maximum absolute residual 2.374e-66
+two-pole weights 1.0 2.0 maximum absolute residual 1.187e-66
+two-pole weights 2.0 7.0 maximum absolute residual 2.374e-66
+two-pole weights 3.0 9.0 maximum absolute residual 2.374e-66

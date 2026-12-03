@@ -1,0 +1,275 @@
+{
+ "schemaVersion": "1.0",
+ "provenance": "Compiled 3 December 2026 for 0.1.0-candidate from the dated searches and source reading of the internal AI-assisted review (2-3 December 2026), refs.bib, REVIEW_SUMMARY.md and the paper. It records scrutiny performed, not historical priority.",
+ "contributionMap": [
+  {
+   "claim": "For a positive Stieltjes propagator with massless residue R and total weight M, the weighted inverse absorptive integral is at most 1/R - 1/M",
+   "unit": "statement",
+   "paperLocation": "Proposition 1, Eq. (3)",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "arXiv and web searches to 2 December 2026 combining the ALR title and arXiv identifier with consistency, inverse propagator, spectral sum rule, pole, corrections and later work; cited later leads followed (Kher-King-Litim-Reichert arXiv:2507.17862v2 read; Glaviano-related arXiv:2605.29159v3 and 2606.13098v2 screened); the Evidence Press corpus",
+     "query": "inverse spectral sum rule or Stieltjes reciprocal bound applied to a Lorentzian graviton flow; spacelike pole omitted by a timelike spectral reconstruction; finite-band test of the ALR on-shell TT flow"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: ALR arXiv:2606.19321v1 (complete, all appendices), PRW arXiv:2507.22169v1 (complete), Fehre et al. arXiv:2111.13232v2 (complete with supplement), Knorr arXiv:2606.18343v1 (complete), Bettinelli-van der Bij arXiv:1206.0176v2 (complete), Bernland-Luger-Gustafsson technical report rev. 1 (2010, complete), Berg author manuscript (26 January 2007; Thms 3.2, 4.10, Rem. 4.11, proof of Thm 5.4)",
+     "query": "ALR Eqs (5)-(9), (16), (18), (29)-(31), (41), (65)-(82), (B1)-(B2); PRW Eqs (26)-(28), (33), (C3)-(C13); classical Herglotz/Stieltjes sum rules and reciprocal representations"
+    }
+   ],
+   "closestPriorWork": "Classical Stieltjes and complete Bernstein reciprocal representations (Berg 2008); Herglotz sum rules (Bernland, Luger and Gustafsson 2011)",
+   "verdict": "known-cited",
+   "verdictNote": "presented as a consequence of classical representation theory; credited"
+  },
+  {
+   "claim": "For fixed finite 0 < R <= M, the least weighted change of the inverse absorption on a compact band is max(C0 - (1/R - 1/M), 0), and it is attained in the positive transform class",
+   "unit": "statement",
+   "paperLocation": "Proposition 2, Eq. (4)",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "arXiv and web searches to 2 December 2026 combining the ALR title and arXiv identifier with consistency, inverse propagator, spectral sum rule, pole, corrections and later work; cited later leads followed (Kher-King-Litim-Reichert arXiv:2507.17862v2 read; Glaviano-related arXiv:2605.29159v3 and 2606.13098v2 screened); the Evidence Press corpus",
+     "query": "inverse spectral sum rule or Stieltjes reciprocal bound applied to a Lorentzian graviton flow; spacelike pole omitted by a timelike spectral reconstruction; finite-band test of the ALR on-shell TT flow"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: ALR arXiv:2606.19321v1 (complete, all appendices), PRW arXiv:2507.22169v1 (complete), Fehre et al. arXiv:2111.13232v2 (complete with supplement), Knorr arXiv:2606.18343v1 (complete), Bettinelli-van der Bij arXiv:1206.0176v2 (complete), Bernland-Luger-Gustafsson technical report rev. 1 (2010, complete), Berg author manuscript (26 January 2007; Thms 3.2, 4.10, Rem. 4.11, proof of Thm 5.4)",
+     "query": "ALR Eqs (5)-(9), (16), (18), (29)-(31), (41), (65)-(82), (B1)-(B2); PRW Eqs (26)-(28), (33), (C3)-(C13); classical Herglotz/Stieltjes sum rules and reciprocal representations"
+    }
+   ],
+   "closestPriorWork": "Classical representation theory (Berg 2008); sum-rule bounds for passive systems (Bernland, Luger and Gustafsson 2011)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "a direct consequence of the classical representation; no prior statement of this optimisation found in the searches (not proof of none)"
+  },
+  {
+   "claim": "For ALR scheme (iii) integrated to zero cutoff, the band [1,3] M_Pl contributes a dimensionless inverse cost between 1.558342274 and 1.558648699 (exact rational enclosure), exceeding the pole capacity of 1",
+   "unit": "statement",
+   "paperLocation": "Section 3, Eqs (5)-(7); CERTIFICATE.md",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "arXiv and web searches to 2 December 2026 combining the ALR title and arXiv identifier with consistency, inverse propagator, spectral sum rule, pole, corrections and later work; cited later leads followed (Kher-King-Litim-Reichert arXiv:2507.17862v2 read; Glaviano-related arXiv:2605.29159v3 and 2606.13098v2 screened); the Evidence Press corpus",
+     "query": "inverse spectral sum rule or Stieltjes reciprocal bound applied to a Lorentzian graviton flow; spacelike pole omitted by a timelike spectral reconstruction; finite-band test of the ALR on-shell TT flow"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: ALR arXiv:2606.19321v1 (complete, all appendices), PRW arXiv:2507.22169v1 (complete), Fehre et al. arXiv:2111.13232v2 (complete with supplement), Knorr arXiv:2606.18343v1 (complete), Bettinelli-van der Bij arXiv:1206.0176v2 (complete), Bernland-Luger-Gustafsson technical report rev. 1 (2010, complete), Berg author manuscript (26 January 2007; Thms 3.2, 4.10, Rem. 4.11, proof of Thm 5.4)",
+     "query": "ALR Eqs (5)-(9), (16), (18), (29)-(31), (41), (65)-(82), (B1)-(B2); PRW Eqs (26)-(28), (33), (C3)-(C13); classical Herglotz/Stieltjes sum rules and reciprocal representations"
+    }
+   ],
+   "closestPriorWork": "ALR arXiv:2606.19321v1 (the flow, kernel and reported normalisation Z = 1.6)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "a source-specific evaluation; no later work addressing this budget found in the searches"
+  },
+  {
+   "claim": "With ALR's two mass-shell subtractions the integrated inverse has one spacelike zero (sqrt(x) = 1.2496 M_Pl); the timelike reconstruction omits the corresponding pole, and isolating it shifts the finite Weyl form-factor coefficient from -0.00638 to +0.00371",
+   "unit": "statement",
+   "paperLocation": "Section 4, Eqs (8)-(10)",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "arXiv and web searches to 2 December 2026 combining the ALR title and arXiv identifier with consistency, inverse propagator, spectral sum rule, pole, corrections and later work; cited later leads followed (Kher-King-Litim-Reichert arXiv:2507.17862v2 read; Glaviano-related arXiv:2605.29159v3 and 2606.13098v2 screened); the Evidence Press corpus",
+     "query": "inverse spectral sum rule or Stieltjes reciprocal bound applied to a Lorentzian graviton flow; spacelike pole omitted by a timelike spectral reconstruction; finite-band test of the ALR on-shell TT flow"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: ALR arXiv:2606.19321v1 (complete, all appendices), PRW arXiv:2507.22169v1 (complete), Fehre et al. arXiv:2111.13232v2 (complete with supplement), Knorr arXiv:2606.18343v1 (complete), Bettinelli-van der Bij arXiv:1206.0176v2 (complete), Bernland-Luger-Gustafsson technical report rev. 1 (2010, complete), Berg author manuscript (26 January 2007; Thms 3.2, 4.10, Rem. 4.11, proof of Thm 5.4)",
+     "query": "ALR Eqs (5)-(9), (16), (18), (29)-(31), (41), (65)-(82), (B1)-(B2); PRW Eqs (26)-(28), (33), (C3)-(C13); classical Herglotz/Stieltjes sum rules and reciprocal representations"
+    }
+   ],
+   "closestPriorWork": "Bettinelli and van der Bij 2012 (explicit tachyonic pole subtraction in electroweak resummation); Knorr 2026 (a pole-free propagator in a different approximation)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the mechanism has explicit precedents, credited; its identification in the ALR truncation is new within the searches"
+  },
+  {
+   "claim": "Of two regulator-line normalisations printed in arXiv:2507.22169v1, only the doubled graviton term reproduces the stated infrared continuum magnitude 61/30 (versus 17/20); its kernel is at least 5/3",
+   "unit": "statement",
+   "paperLocation": "Appendix B",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: ALR arXiv:2606.19321v1 (complete, all appendices), PRW arXiv:2507.22169v1 (complete), Fehre et al. arXiv:2111.13232v2 (complete with supplement), Knorr arXiv:2606.18343v1 (complete), Bettinelli-van der Bij arXiv:1206.0176v2 (complete), Bernland-Luger-Gustafsson technical report rev. 1 (2010, complete), Berg author manuscript (26 January 2007; Thms 3.2, 4.10, Rem. 4.11, proof of Thm 5.4)",
+     "query": "ALR Eqs (5)-(9), (16), (18), (29)-(31), (41), (65)-(82), (B1)-(B2); PRW Eqs (26)-(28), (33), (C3)-(C13); classical Herglotz/Stieltjes sum rules and reciprocal representations"
+    },
+    {
+     "date": "2026-12-03",
+     "corpus": "Claude cross-model proof audit and the reviser's independent recomputation, 3 December 2026",
+     "query": "PRW regulator-line normalisation: literal (C3)+(C4) versus doubled graviton term against the stated one-loop infrared continuum 61/30; reciprocal direction in Berg; shifted application at positive cutoff"
+    }
+   ],
+   "closestPriorWork": "PRW arXiv:2507.22169v1 Eqs (27b), (C10), (33)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "a normalisation comparison of printed preprint equations; no claim about the authors' implementation or the converged iteration"
+  },
+  {
+   "claim": "Method: reciprocal Stieltjes representation turned into an inverse budget; least-change construction by scaling the band inverse measure plus an exterior atom; integer and rational enclosure with Machin pi bounds, alternating log series and outward dyadic rounding; factorisation of the subtracted inverse to locate the omitted pole",
+   "unit": "method",
+   "paperLocation": "Sections 2-4; CERTIFICATE.md",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "arXiv and web searches to 2 December 2026 combining the ALR title and arXiv identifier with consistency, inverse propagator, spectral sum rule, pole, corrections and later work; cited later leads followed (Kher-King-Litim-Reichert arXiv:2507.17862v2 read; Glaviano-related arXiv:2605.29159v3 and 2606.13098v2 screened); the Evidence Press corpus",
+     "query": "inverse spectral sum rule or Stieltjes reciprocal bound applied to a Lorentzian graviton flow; spacelike pole omitted by a timelike spectral reconstruction; finite-band test of the ALR on-shell TT flow"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: ALR arXiv:2606.19321v1 (complete, all appendices), PRW arXiv:2507.22169v1 (complete), Fehre et al. arXiv:2111.13232v2 (complete with supplement), Knorr arXiv:2606.18343v1 (complete), Bettinelli-van der Bij arXiv:1206.0176v2 (complete), Bernland-Luger-Gustafsson technical report rev. 1 (2010, complete), Berg author manuscript (26 January 2007; Thms 3.2, 4.10, Rem. 4.11, proof of Thm 5.4)",
+     "query": "ALR Eqs (5)-(9), (16), (18), (29)-(31), (41), (65)-(82), (B1)-(B2); PRW Eqs (26)-(28), (33), (C3)-(C13); classical Herglotz/Stieltjes sum rules and reciprocal representations"
+    }
+   ],
+   "closestPriorWork": "Berg 2008; Bernland, Luger and Gustafsson 2011; standard interval enclosure techniques",
+   "verdict": "known-cited",
+   "verdictNote": "the tools are classical and credited; their combination for this consistency test is new within the searches"
+  }
+ ],
+ "sourcesReadInFull": [
+  {
+   "citation": "Assant, G., Litim, D. F. and Reichert, M., arXiv:2606.19321v1 (2026)",
+   "usedFor": "the flow, kernel, normalisation, subtractions and Weyl coefficient tested",
+   "readWhat": "complete v1 text with appendices; equation dictionary audited",
+   "evidenceLocator": "https://doi.org/10.48550/arXiv.2606.19321",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Pawlowski, J. M., Reichert, M. and Wessely, J., arXiv:2507.22169v1 (2025); published Phys. Lett. B 880, 140844 (2026)",
+   "usedFor": "Appendix A and B comparisons; equation references to v1 only",
+   "readWhat": "complete v1 preprint; published version not compared",
+   "evidenceLocator": "https://arxiv.org/abs/2507.22169v1",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Fehre, J., Litim, D. F., Pawlowski, J. M. and Reichert, M., Phys. Rev. Lett. 130, 081501 (2023)",
+   "usedFor": "prior Lorentzian spectral context",
+   "readWhat": "arXiv:2111.13232v2 complete with supplement",
+   "evidenceLocator": "https://doi.org/10.1103/PhysRevLett.130.081501",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Knorr, B., arXiv:2606.18343v1 (2026)",
+   "usedFor": "a pole-free propagator in a different approximation",
+   "readWhat": "complete preprint with supplement",
+   "evidenceLocator": "https://arxiv.org/abs/2606.18343",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Bettinelli, D. and van der Bij, J. J., Phys. Rev. D 86, 045018 (2012)",
+   "usedFor": "precedent for tachyonic pole subtraction",
+   "readWhat": "arXiv:1206.0176v2 complete",
+   "evidenceLocator": "https://doi.org/10.1103/PhysRevD.86.045018",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Berg, C., author manuscript 26 January 2007; in Positive Definite Functions (2008), pp. 15-45",
+   "usedFor": "reciprocal Stieltjes and complete Bernstein representations",
+   "readWhat": "Theorems 3.2 and 4.10, Remark 4.11, proof of Theorem 5.4",
+   "evidenceLocator": "https://web.math.ku.dk/~berg/manus/castellon.pdf",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Bernland, A., Luger, A. and Gustafsson, M., J. Phys. A 44, 145205 (2011)",
+   "usedFor": "classical Herglotz sum rules and singular-measure contributions",
+   "readWhat": "technical report revision 1, June 2010, complete",
+   "evidenceLocator": "https://doi.org/10.1088/1751-8113/44/14/145205",
+   "date": "2026-12-02"
+  }
+ ],
+ "limitationTriage": [
+  {
+   "limitation": "The result concerns the printed gauge-fixed truncation and its stated normalisation and subtraction assumptions",
+   "closingQuestion": "Does a gauge-invariant or observable formulation show the same obstruction?",
+   "triedOrSearched": "Section 5 states what an improved calculation must do",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "requires a different calculation",
+   "whyNotClosedNow": "requires a new gravitational flow or amplitudes, outside this paper"
+  },
+  {
+   "limitation": "No comparison with source-author software or matched numerical arrays",
+   "closingQuestion": "What did the source implementation compute at each step?",
+   "triedOrSearched": "the paper reconstructs consequences of printed equations only and says so",
+   "estimatedCost": "external",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "needs the source software",
+   "whyNotClosedNow": "needs the source software"
+  },
+  {
+   "limitation": "The signed-tail application needs a common renormalisation scale between fixed and zero cutoff",
+   "closingQuestion": "Can the zero-cutoff inverse asymptotic be derived directly?",
+   "triedOrSearched": "stated conditionally in Appendix C",
+   "estimatedCost": "days",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "an exchange-of-limits problem, stated as an assumption",
+   "whyNotClosedNow": "an exchange-of-limits problem, stated as an assumption"
+  },
+  {
+   "limitation": "PRW comparisons use preprint arXiv:2507.22169v1; the published journal version was not compared",
+   "closingQuestion": "Does the published version print the same normalisations?",
+   "triedOrSearched": "recorded in the Limitations paragraph; coordinator decision of 3 December 2026 restricts every PRW use to v1",
+   "estimatedCost": "hours",
+   "cheap": true,
+   "decision": "OPEN",
+   "reasonOpen": "access route outside this release; scope restricted to v1 instead",
+   "whyNotClosedNow": "access route outside this release; every PRW statement is scoped to v1"
+  },
+  {
+   "limitation": "Roots, crossings and form-factor digits are floating-point diagnostics",
+   "closingQuestion": "Can the pole position and Weyl coefficient be enclosed rigorously?",
+   "triedOrSearched": "only the decisive band inequality was certified",
+   "estimatedCost": "days",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "not load-bearing for the main inequality",
+   "whyNotClosedNow": "not load-bearing for the main inequality"
+  },
+  {
+   "limitation": "The decisive band excess rested on floating-point quadrature",
+   "closingQuestion": "Is the [1,3] band cost above 1 rigorously?",
+   "triedOrSearched": "exact rational certificate added in revision",
+   "estimatedCost": "hours",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "The repair question for fixed finite total weight was unanswered",
+   "closingQuestion": "What is the smallest band change that restores positivity?",
+   "triedOrSearched": "Proposition 2 added in revision",
+   "estimatedCost": "hours",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "A literal reading of the PRW pole-input kernel failed the preprint's stated infrared magnitude",
+   "closingQuestion": "Which printed normalisation is consistent with 61/30?",
+   "triedOrSearched": "Appendix B normalisation note, exact identities in check_kernel.py",
+   "estimatedCost": "hours",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  }
+ ],
+ "extensionScout": {
+  "by": "the internal review (Codex gpt-6-astra) and the Claude cross-model audit",
+  "date": "2026-12-02",
+  "proposals": [
+   "certify the decisive band inequality exactly",
+   "least finite-band change for fixed finite total weight",
+   "apply the finite-band test to the PRW initial iterate on the doubled reading",
+   "gauge-invariant or observable formulation"
+  ],
+  "actions": [
+   "done: CERTIFICATE.md and certify_band.py",
+   "done: Proposition 2",
+   "not attempted: needs its own computation; no finite-band claim is made for PRW",
+   "not attempted (listed as open in Section 5)"
+  ]
+ }
+}

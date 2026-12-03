@@ -1,0 +1,80 @@
+{
+ "title": "A finite-energy consistency test for the Lorentzian graviton propagator",
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "description": "<p><strong>Unrefereed research candidate.</strong> An inverse spectral sum rule applied to a graviton flow at zero cutoff.</p><p><strong>Context.</strong> A positive spectrum describes the states to which a field can couple. Recent renormalisation-group calculations in Lorentzian signature integrate a flow for the inverse graviton propagator and then reconstruct a positive graviton spectrum from the timelike discontinuity of its reciprocal. In a consistent calculation, integrating that spectrum must give back the propagator obtained from the inverse. This paper tests that agreement for one printed approximation: the gauge-fixed, on-shell transverse-traceless truncation of Assant, Litim and Reichert (arXiv:2606.19321v1, scheme (iii)).</p><p><strong>Results.</strong> (a) A classical representation theorem turns the massless pole residue R and total spectral weight M of a positive propagator into a bound 1/R - 1/M on the inverse propagator's weighted absorption (Proposition 1). (b) For prescribed finite total weight, the smallest weighted change on a finite band that restores this constraint is max(C0 - (1/R - 1/M), 0), and it is attained (Proposition 2). (c) For the printed flow integrated to zero cutoff, the band from one to three unreduced Planck masses already exceeds the limit fixed by the massless pole: an exact rational certificate puts its dimensionless contribution between 1.558342274 and 1.558648699, while the pole permits at most one; preserving the residue requires a reduction of more than 35.8% on that band. (d) With the specified mass-shell subtractions the integrated inverse has one zero at positive Euclidean squared momentum (sqrt(x) = 1.2496 Planck masses); its reciprocal therefore contains an extra pole that a reconstruction from the timelike spectrum omits. Isolating that term shifts the finite infrared coefficient of the Weyl-curvature form factor from -0.00638 to +0.00371, in the stated reconstruction convention. (e) Appendices treat a fixed positive cutoff, two printed regulator-line normalisations in arXiv:2507.22169v1 (only the doubled graviton term matches the stated infrared continuum magnitude, and its kernel is strictly positive), a signed spectral measure with logarithmic tails, and a closed-form model.</p><p><strong>Scope and assurance.</strong> Scope: the result concerns the printed gauge-fixed truncation with its stated normalisation and subtraction assumptions. It does not settle the existence or unitarity of a gravitational ultraviolet fixed point, reconstruct the source authors' software, or construct a gravity flow. The spacelike pole belongs to the truncated, subtracted inverse; it implies neither a physical graviton mass nor a vacuum instability of the exact theory. The PRW comparison uses preprint arXiv:2507.22169v1 only; the published journal version was not compared. Assurance: internal AI-assisted review (Codex gpt-6-astra led the review panel, revision and replay; Claude carried out a cross-model proof audit, recorded as AI-assisted adversarial review), one exact rational certificate, numerical diagnostics with declared tolerances, and a clean replay in ordinary and optimized Python with negative controls. Not peer reviewed. Author: Anonymous. Text CC0-1.0; code MIT.</p>",
+ "creators": [
+  {
+   "name": "Anonymous"
+  }
+ ],
+ "access_right": "open",
+ "license": "cc-zero",
+ "version": "0.1.0-candidate",
+ "publication_date": "2026-12-03",
+ "doi": "10.5281/zenodo.24767903",
+ "keywords": [
+  "Lorentzian quantum gravity",
+  "asymptotic safety",
+  "graviton propagator",
+  "spectral function",
+  "Kallen-Lehmann representation",
+  "Stieltjes function",
+  "sum rule",
+  "functional renormalisation group",
+  "exact arithmetic certificate"
+ ],
+ "notes": "Code (*.py and the CI workflow) is MIT; prose, manuscript, figure, bibliography, results and records are CC0-1.0.",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/ipitchford/lorentzian-graviton-finite-energy-consistency/tree/v0.1.0-candidate",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://evidencepress.org/releases/lorentzian-graviton-finite-energy-consistency/",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.1103/PhysRevLett.130.081501",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1016/j.physletb.2026.140844",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.48550/arXiv.2606.19321",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1103/PhysRevD.86.045018",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1088/1751-8113/44/14/145205",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://arxiv.org/abs/2507.22169v1",
+   "relation": "references",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://arxiv.org/abs/2606.18343",
+   "relation": "references",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://web.math.ku.dk/~berg/manus/castellon.pdf",
+   "relation": "references",
+   "scheme": "url"
+  }
+ ]
+}

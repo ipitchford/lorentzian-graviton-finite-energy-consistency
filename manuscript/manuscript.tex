@@ -1,0 +1,179 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,top=20mm,bottom=20mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,xcolor,hyperref,fancyhdr}
+\usepackage{fontspec}
+\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\definecolor{ink}{HTML}{324448}\definecolor{wine}{HTML}{783452}
+\hypersetup{colorlinks=true,allcolors=wine,pdfauthor={Anonymous},pdftitle={A finite-energy consistency test for the Lorentzian graviton propagator}}
+\author{Anonymous}
+\pagestyle{fancy}\fancyhf{}\lhead{\sffamily\footnotesize Lorentzian quantum gravity}\rhead{\sffamily\footnotesize Spectral consistency}\cfoot{\thepage}\setlength{\headheight}{14pt}
+\newtheorem{proposition}{Proposition}
+\newcommand{\dd}{\mathrm{d}}
+\setlength{\emergencystretch}{2em}\raggedbottom\linespread{0.985}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\sffamily\small\color{wine} Anonymous \hfill DOI \href{https://doi.org/10.5281/zenodo.24767903}{10.5281/zenodo.24767903} \hfill 2 DECEMBER 2026}\par
+\vspace{5mm}
+{\raggedright\noindent\fontsize{25}{28}\selectfont\bfseries A finite-energy consistency test for the Lorentzian graviton propagator\par}
+\vspace{3mm}
+\noindent{\large An inverse spectral sum rule applied to a graviton flow at zero cutoff}\par
+\vspace{6mm}
+\noindent\textbf{Abstract.}
+A Lorentzian renormalisation-group calculation can produce a positive graviton spectrum in two steps. It integrates an inverse propagator $F$ and then uses the timelike discontinuity of $1/F$ to reconstruct a propagator. The reconstruction must give back $1/F$. We test this requirement in the gauge-fixed, on-shell transverse-traceless truncation of Assant, Litim and Reichert. A positive spectral measure with massless residue $R$ (the weight of its zero-mass pole) and total weight $M$ (the integrated spectral measure) bounds the inverse absorptive integral by $1/R-1/M$. Here absorption means minus the imaginary part of the inverse propagator on the lower timelike cut. Integrating the displayed graviton and ghost flows to zero cutoff exhausts the reported unit-weight bound at $1.1264\,M_{\rm Pl}$. An exact-arithmetic enclosure shows that the band from one to three Planck masses alone contributes more than 1.558 times the maximum allowed by the massless pole. Preserving that residue requires a reduction exceeding $35.8\%$ on the band. We give a sharp least-change formula for fixed finite total weight. With the specified mass-shell subtractions the integrated inverse has one zero at positive Euclidean squared momentum, $\sqrt{x}=1.2496\,M_{\rm Pl}$. Removing the corresponding pole preserves the positive timelike cut while changing the inverse. The finite infrared coefficient of the Weyl-curvature form factor shifts from $-0.00638$ to $+0.00371$, matching the reported value in the stated reconstruction convention. The obstruction applies to the specified truncation. It leaves open the existence and unitarity of a gravitational ultraviolet fixed point.
+\section{The question a positive spectrum leaves open}
+A quantum theory of gravity with an ultraviolet fixed point would approach a scale-independent form at high energy. To describe physical probabilities it must also admit unitary evolution. Recent calculations work directly in Lorentzian signature, where a propagator's imaginary part records the states to which a field couples. Fehre and colleagues computed a graviton spectral function in this setting \cite{fehre}. In arXiv:2507.22169v1, Pawlowski, Reichert and Wessely (PRW) fed a scattering continuum back into an on-shell flow \cite{prw}. Assant, Litim and Reichert (ALR) treated the transverse-traceless (TT) and scalar modes together and compared several renormalisation conditions \cite{alr}.
+A different analytical approximation by Knorr gives a spin-two propagator with no extra poles \cite{knorr}. The choice of equations and field matters when comparing these results. The TT field in the Lorentzian flows is a gauge-fixed metric fluctuation. These studies ask whether its propagator can have the spectral properties associated with a positive-norm field. The unitarity of observable scattering requires further information.
+\par
+The calculation has two routes to the same spacelike answer. One integrates the flow for the inverse two-point function $F$ and evaluates $1/F$ at spacelike momentum. The other takes the discontinuity of $1/F$ on the timelike axis, adds the specified massless pole, and integrates the resulting spectrum. Equality requires control of singularities away from the timelike cut. A pole at positive Euclidean momentum would be invisible in the second route. Electroweak resummations provide explicit precedents for this problem \cite{bett}.
+\par
+Our main application is ALR scheme (iii), where the displayed flow admits integration to zero cutoff at every external frequency. We first derive a necessary bound from positivity. We then compare it with the printed flow on a finite interval, identify the missing pole, and explain how the reconstructed spectrum can nevertheless look correctly normalised. The appendices check other logarithmic tails, including one case with a signed measure. Throughout, $s=\omega^2$ is timelike squared mass, $x>0$ is Euclidean squared momentum, and $M_{\rm Pl}=G_N^{-1/2}$.
+\section{How much absorption a positive propagator permits}
+This section bounds the inverse absorption using only a positive spectrum and its endpoint weights. Suppose the scalar coefficient of the propagator at a fixed renormalisation scale has the unsubtracted Källén--Lehmann representation, for $z\in\mathbb C\setminus(-\infty,0]$,
+\begin{equation}
+ G(z)=\int_{[0,\infty)}\frac{\mu(dt)}{z+t},\qquad
+ R=\mu(\{0\})>0,\qquad M=\mu([0,\infty)),\qquad F=1/G.\label{eq:KL}
+\end{equation}
+Here $\mu$ is positive, $\int(1+t)^{-1}\mu(dt)<\infty$, and $M$ may be infinite. We allow a continuum down to zero. On the lower lip of the cut define $b(s)=-\operatorname{Im}F(-s-i0)$ almost everywhere. For a direct spectral density $f$ per unit $s$, $\operatorname{Im}G(-s-i0)=\pi f(s)$, so $b(s)=\pi f(s)/|G(-s-i0)|^2$ wherever these values are finite and $G\ne0$.
+\begin{proposition}[Inverse spectral sum rule]\label{prop:budget}
+There is a positive measure $\nu$ on $(0,\infty)$ such that
+\begin{equation}
+ \frac{F(z)}z=\frac1M+\int_{(0,\infty)}\frac{\nu(dt)}{z+t},
+ \qquad \int_{(0,\infty)}\frac{\nu(dt)}t=\frac1R-\frac1M.
+ \label{eq:inv}
+\end{equation}
+Its absolutely continuous part is $b(t)\,dt/(\pi t)$. In particular, at every finite $S$,
+\begin{equation}
+ I(S):=\frac1\pi\int_0^S\frac{b(s)}{s^2}\,ds
+ \ \leq\ \frac1R-\frac1M\ \leq\ \frac1R.\label{eq:constraint}
+\end{equation}
+\end{proposition}
+\begin{proof}
+The reciprocal of a nonzero Stieltjes function is a complete Bernstein function \cite[Thm.~4.10, Rem.~4.11, and the proof of Thm.~5.4]{bergspbs}. Its representation is $F(z)=a+dz+\int z/(z+t)\,\nu(dt)$ with $a,d\ge0$ and $\int(1+t)^{-1}\nu(dt)<\infty$. In \eqref{eq:KL}, $xG(x)\to R$ as $x\downarrow0$ and $xG(x)\uparrow M$ as $x\to\infty$. The first limit follows by dominated convergence at any finite reference $x$, the second by monotone convergence. Thus $a=0$, $d=1/M$ (zero for infinite $M$), and the limit at zero yields \eqref{eq:inv}. Stieltjes inversion of $F(z)/z$ gives the density. Dropping its singular part and restricting the integral gives \eqref{eq:constraint}.
+\end{proof}
+Weighted sum rules for Herglotz functions are classical \cite{ber}. The content of the test is its evaluation on a particular gravity flow. A zero of $G$ in a spectral gap can contribute an atom to $\nu$. Such an atom leaves less room for continuous absorption. For example, $G(x)=R/x+(M-R)/(x+\ell)$, $0<R<M$, has $b=0$ almost everywhere. The entire right-hand side of \eqref{eq:inv} comes from the inverse pole at $t=R\ell/M$. For a field multiplied by a constant, both the integral and the bound scale by the same inverse squared factor. For a lowest pole at $t=m^2>0$ one applies the result to $G(z-m^2)$; the weight in \eqref{eq:constraint} becomes $(s-m^2)^{-2}$.
+\par
+The same representation gives an exact measure of how much an excessive absorptive part must change. The following consequence of the classical representation theorem concerns freely chosen positive two-point functions; it does not construct a gravitational flow.
+\begin{proposition}[Least change on a finite band]\label{prop:repair}
+Fix $0<R\le M<\infty$ and a squared-mass band $W=[s_1,s_2]$, with $0<s_1<s_2<\infty$. Let $b_0\ge0$ be measurable on $W$, with finite cost
+\[
+ C_0=\frac1\pi\int_W\frac{b_0(s)}{s^2}\,ds,
+ \qquad \beta=\frac1R-\frac1M.
+\]
+Among all positive propagators of the form \eqref{eq:KL} with these $R,M$, the smallest weighted change of their inverse absorption $b_G$ is
+\begin{equation}
+ \min_G\frac1\pi\int_W\frac{|b_G(s)-b_0(s)|}{s^2}\,ds
+       =\max\{C_0-\beta,0\}.\label{eq:repair}
+\end{equation}
+\end{proposition}
+\begin{proof}
+Proposition~\ref{prop:budget} and the integral triangle inequality give the lower bound. To attain it, set $\lambda=\min\{1,\beta/C_0\}$ if $C_0>0$, and $\lambda=1$ otherwise. Choose any $t_*>s_2$ and define
+\[
+ \nu(dt)=\mathbf1_W(t)\frac{\lambda b_0(t)}{\pi t}\,dt
+       +t_*(\beta-\lambda C_0)\,\delta_{t_*}(dt),
+ \qquad F(z)=\frac zM+\int\frac z{z+t}\,\nu(dt).
+\]
+The measure is finite and positive. By \cite[Thm.~4.10]{bergspbs}, this nonconstant complete Bernstein function is holomorphic on the cut plane, with $\operatorname{Im}F>0$ in the upper half-plane and $F>0$ on $(0,\infty)$; hence $G=1/F$ is holomorphic there with $\operatorname{Im}G<0$ in the upper half-plane and $G>0$ on $(0,\infty)$, so \cite[Thm.~3.2]{bergspbs} makes $G$ Stieltjes. Since $F(x)\ge x/M$, that reciprocal has no constant contact term. Moreover, $F(x)/x\to1/R$ at zero and $F(x)/x\to1/M$ at infinity. The corresponding spectral measure therefore has massless residue $R$ and total mass $M$. Its inverse absorption is $\lambda b_0$ almost everywhere on $W$, which attains \eqref{eq:repair}. This includes $M=R$, when $G(z)=R/z$ and the absorption vanishes.
+\end{proof}
+For unspecified total mass, Proposition~\ref{prop:budget} still supplies the necessary cost ceiling $1/R$. We make no attainment claim for $M=\infty$: that case requires separate control of a possible constant term in $G$.
+\input{alr}
+\begin{figure}[tb]
+\centering\includegraphics[width=\linewidth]{finite-energy.pdf}
+\caption{Zero-cutoff on-shell TT flow in the truncation of \cite{alr}. Left, the continuous inverse integral multiplied by the massless propagator residue $R=1/Z$ crosses both available bounds. Right, the twice-subtracted inverse changes sign where its reciprocal develops a spacelike pole. The inverse of the positive spectral reconstruction stays positive. The two propagators have the same timelike discontinuity. Lines are evaluations of the printed flow.}\label{fig:budget}
+\end{figure}
+\section{What the timelike reconstruction omits}\label{sec:pole}
+This section isolates the pole that the timelike reconstruction omits. The inverse flow fixes a discontinuity; the subtraction constants fix a continuation. To see how a positive cut can coexist with the discrepancy above, take $d=1/R$ and the twice-subtracted dispersion relation at the massless pole,
+\begin{equation}
+ F_{\rm disp}(x)=x[d-Q(x)],\qquad Q(x)=\int_0^\infty\frac{x}{x+s}\,d\eta(s),\qquad
+ d\eta(s)=\frac{b(s)}{\pi s^2}\,ds.\label{eq:disp}
+\end{equation}
+This formula assumes the stated constant and slope at zero and no further subtraction function or independent inverse pole. For the on-shell flow the first derivative exists even though higher derivatives can have infrared logarithms. These are the hypotheses under which we assign a location to a spacelike pole. The finite-interval obstruction in \eqref{eq:constraint} makes no dispersion assumption about a nonpositive candidate.
+\par
+For $b\ge0$, $Q$ increases continuously from zero to $\eta((0,\infty))$ whenever $\int(1+s)^{-1}d\eta<\infty$. If that total exceeds $d$, the inverse crosses zero exactly once at positive $L$, where $Q(L)=d$. To identify the full missing term, factor
+\[
+ F_{\rm disp}(z)=z(L-z)J(z),\qquad J(z)=\int\frac{s\,d\eta(s)}{(L+s)(z+s)}.
+\]
+Since $J$ is a nonzero Stieltjes function with $\int(1+s)^{-1}\frac{s}{L+s}\,d\eta(s)<\infty$, the reciprocal representation \cite[Thm.~4.10 and proof of Thm.~5.4]{bergspbs} gives $1/J(z)=A+Dz+\int z/(z+t)\,\sigma(dt)$ with $A,D,\sigma\ge0$. Partial fractions give
+\begin{align}
+ \frac1{F_{\rm disp}(z)}&=G_+(z)-\frac{C_L}{z-L},&
+ G_+(z)&=\frac{A}{Lz}+\int\frac{\sigma(dt)}{(L+t)(z+t)},\label{eq:removed}\\
+ C_L&=\frac AL+D+\int\frac{\sigma(dt)}{L+t}=-\frac1{F'_{\rm disp}(L)}>0.\nonumber
+\end{align}
+Here $A/L=R$. The nonnegative spectral measure of $G_+$ contains all poles on physical squared masses and the entire timelike cut. It has total mass $C_L-D$. For the flow studied here $\eta$ has infinite mass, and $xJ(x)\uparrow\int s/(L+s)\,d\eta=\infty$ implies $D=0$. The negative residue at the spacelike pole then cancels the entire positive spectral mass in the large-$x$ expansion of $1/F_{\rm disp}$. For ALR scheme (iii) the predicted total positive weight is $1.58372741/Z$. Normalising this reconstructed weight to one gives $Z=1.58372741$, which rounds to the authors' $1.6$. That numerical agreement explains how their reported normalisation can coexist with the missing pole. At zero cutoff their Eq.~(31), using the inverse reconstructed by (30), specifies precisely the timelike cut of $1/F_{\rm disp}$; adding the stated massless pole and integrating that spectrum gives $G_+$. Their Sec.~VI.C.1 also reports the $1/x$ ultraviolet scaling of the spacelike propagators, consistent with $G_+$ here. These printed relations do not identify what their numerical implementation did at each step. A timelike discontinuity can therefore reproduce all positive spectral weight while missing an order-$1/x$ contribution to the spacelike propagator.
+\par
+
+Given the massless pole and the full distribution on positive timelike squared masses, $G_+$ is the unique unsubtracted positive reconstruction, by Stieltjes inversion and the absence of a constant contact term. Its inverse obeys
+\[
+ F_+(z)=\frac{(z-L)F_{\rm disp}(z)}{z-L+C_L F_{\rm disp}(z)},\qquad
+ b_+(s)=\frac{b(s)}{\left|1-C_L F_{\rm disp}(-s-i0)/(s+L)\right|^2}.
+\]
+Thus keeping the direct spectrum fixes the change required in the inverse absorption at each frequency. This supplies a consistent two-point function, without specifying vertices or a new gravitational flow that generates it.
+
+There is a practical check even at frequencies below the crossing. In consistent field units a flow and its independently reconstructed spectrum must satisfy
+\[
+ \mathcal D(x)=F_{\rm flow}(x)\left[\frac R x+
+ \int_0^\infty\frac{f(s)}{x+s}\,ds\right]-1=0
+ \quad (x>0).
+\]
+Evaluating this product with $F_{\rm flow}$ computed independently is essential. Defining $F$ by inverting the reconstructed bracket enforces the identity by construction. A momentum-independent field rescaling cancels from $\mathcal D$. As a numerical check, direct integration of $\operatorname{Im}[1/F_{\rm disp}(-s-i0)]/\pi$ over the timelike axis gives a continuum weight of $0.58372741/Z$. At $x=M_{\rm Pl}^2$ it gives $ZxG_+(x)=1.17404200$ after adding the massless pole, whereas $Zx/F_{\rm disp}(x)=3.99464108$. This quadrature uses no pole residue as input.
+\subsection*{A check from the Weyl-curvature form factor}
+The reconstruction also changes a coefficient of the effective action. ALR extract the coefficient $f_C(x)$ multiplying a term quadratic in the Weyl curvature and quote its finite infrared part in their Eq.~(82). For the comparison we use the classical, unit-residue normalisation $\widehat G=ZG$ and write their Eq.~(79) as
+\[
+ f_C(x)=-\frac{1-[x\widehat G(x)]^{-1}}{32\pi G_N x}
+       =a_C+b_C\log(x/M_{\rm Pl}^2)+o(1).
+\]
+This specifies the field convention explicitly. In the printed integral of (79) the measure differs from that in (5); using $\rho_{\rm form}=Z\rho/\pi$ in that integral makes $x\widehat G(x)\to1$ and recovers their (81). For the integrated inverse, $f_C^{\rm flow}=-H(x)/(32\pi G_N x)$ with the $H$ of \eqref{eq:alrH}. Its expansion gives
+\[
+ b_C=\frac{61}{1920\pi^2},\qquad
+ a_C^{\rm flow}=\frac{1}{384\pi^2}\int_0^1K(v)\log\!\frac{1-v^2}{4g_*}\,dv
+       =-0.00637713\ldots .
+\]
+By \eqref{eq:removed}, $\widehat G_+(x)-\widehat G_{\rm flow}(x)\to-ZC_L/L$ as $x\downarrow0$. Expanding the two reciprocals gives
+\[
+ a_C^+-a_C^{\rm flow}=\frac{ZC_L}{32\pi G_N L}
+        =0.01008887\ldots,\qquad a_C^+=0.00371174\ldots .
+\]
+Both routes reproduce ALR's logarithmic coefficient. Only the reconstruction from the timelike spectrum reproduces their finite part $a_C^{(\mathrm{iii})}\simeq0.0037$. This comparison uses the same renormalisation and the unreduced reference scale $M_{\rm Pl}=G_N^{-1/2}$ throughout; replacing it by $M_{\rm Pl}/\sqrt{8\pi}$ would decrease $a_C$ by $b_C\log(8\pi)\simeq0.01038$. The finite coefficient is scheme dependent. Its shift identifies a consequence of the analytic choice within that convention. As a further check on the loop conventions, the companion scalar kernel in (B2) puts its continuum sign change at $273.6\,M_{\rm Pl}$, consistent with ALR's estimate of about $300\,M_{\rm Pl}$ in Sec.~VI.C.1. The positive-measure test concerns the TT channel.
+
+\section{What the test requires of an improved calculation}
+For the specified on-shell flow, a finite stretch of the timelike axis already excludes the joint assignment of the calculated inverse and the reported positive Källén--Lehmann propagator. A second bound survives any revision of the total spectral weight that leaves the pole residue fixed. Under the authors' two mass-shell subtractions the analytic continuation exhibits the singularity responsible for the disagreement. The spacelike pole belongs to the truncated, subtracted inverse; it implies neither a physical graviton mass nor a vacuum instability of the exact theory.
+\par
+An improved calculation can change the conclusion in two distinct ways. A change in the vertex or continuum contribution can reduce the computed absorption before it exhausts \eqref{eq:constraint}. A generalised spectral representation can include singularities outside the ordinary mass spectrum, in which case one must specify their contribution to any observable. Changing a real local subtraction alone leaves $b(s)$ unchanged. The gauge-fixed TT coefficient supplies a precise diagnostic for a proposed truncation. A unitarity claim for quantum gravity still needs gauge-invariant amplitudes or observables on a positive physical Hilbert space, with their own cutting or positivity conditions.
+\paragraph{Reproducibility.} The accompanying programs evaluate the loop integrals, reproduce the figure, and compare timelike and spacelike derivations. The rational enclosure in \texttt{certify\_band.py} certifies the stated band bounds using integer arithmetic; its method is documented in \texttt{CERTIFICATE.md}. The other numerical values are quadrature and root-finding diagnostics, not rigorous enclosures. Checks remain active under Python optimisation. The numerical results use the public equations. Matched arrays for the original integrated inverse and reconstructed propagator were unavailable for an implementation-level comparison.
+\paragraph{Limitations.} The PRW comparison uses preprint arXiv:2507.22169v1; the published version (\emph{Phys. Lett. B} 880, 140844) was not compared in full text.
+\paragraph{Preparation and status.} Drafting, revision and internal checks used AI assistance. This is an unrefereed draft; internal review and successful replay do not constitute external validation.
+\paragraph{Licence.} Text and original figure: CC0 1.0. Accompanying code: MIT. Author: Anonymous.
+\appendix
+\section{Comparison with the on-shell graviton calculation of PRW}
+This appendix explains which PRW quantities could enter the same test. In arXiv:2507.22169v1, PRW define the TT inverse and the positive spectral propagator in the same field convention \cite[Eqs.~(4), (11)--(15), (28)--(32)]{prw}. Their unrescaled field has $R=1$ and reported $M\simeq1.486$. Its bound is $1-1/1.486\simeq0.327$. The field with unit total weight instead has $R=1/1.486$ and a bound of $0.486$. These are two normalisations of one test.
+\par
+At fixed positive lower cutoff, Appendix C.3 of that preprint derives an inverse absorptive magnitude of order $s\log s$ and uses the real part of order $s\log^2 s$ to motivate the direct density $f(s)\propto1/[s\log^3 s]$. At $k>0$ the lowest pole is at squared mass $k^2$, so the relevant form of Proposition~\ref{prop:budget} applies to $G_k(z-k^2)$, with residue $R_k=\mu_k(\{k^2\})>0$ and weight $(s-k^2)^{-2}$. For $b_k(s)\sim c s\log(s/\Lambda^2)$ with $c>0$, the tail of this shifted integral obeys $\pi^{-1}\int^{S} b_k(s)(s-k^2)^{-2}ds\sim c\log^2(S/\Lambda^2)/(2\pi)$, since $(s-k^2)^{-2}=s^{-2}[1+O(k^2/s)]$. It exceeds the finite bound $1/R_k-1/M_k\le1/R_k$, where $M_k$ is the total spectral mass at that same cutoff. Thus that inverse cannot belong to the same positive Stieltjes propagator. The direct density itself is integrable and presents no such obstruction. PRW evaluate the physical spectrum at $k=0$ and feed the continuum back into the flow. We have no matched inverse data from that converged iteration. The next appendix compares the two printed regulator-line normalisations at zero cutoff with pole inputs. Neither reading is imputed to the converged iteration.
+\input{kernel}
+\input{signed}
+\section{A closed-form check of the missing pole}
+A solvable example shows explicitly how a positive cut can conceal a spacelike pole. Consider a test inverse with a threshold $T>0$ and absorption $b(s)=a s\,\operatorname{arcosh}\sqrt{s/T}$ above $T$, zero below, $a>0$. In \eqref{eq:disp}, integration by parts followed by $s=T\cosh^2 u$ gives
+\[
+ Q(x)=\frac a\pi\int_0^\infty\log[1+(x/T)\operatorname{sech}^2u]\,du
+      =\frac a\pi\operatorname{arsinh}^2\sqrt{x/T}.
+\]
+For the last equality differentiate with respect to $x/T$, substitute $v=\tanh u$ and fix the constant at $x=0$. Put $r=\sqrt{\pi d/a}$. Then $L=T\sinh^2r$ and $C_L=Rr\coth r$. The direct continuum has density
+\[
+ f(s)=\frac{a u}{\pi s\{[d-a(u^2-\pi^2/4)/\pi]^2+a^2u^2\}},
+ \qquad u=\operatorname{arcosh}\sqrt{s/T}.
+\]
+It is positive and decays as $1/(s\log^3s)$. Hence both the expected direct tail and any assigned ratio $M_+/R=r\coth r>1$ can occur in a cut reconstruction that omits a spacelike pole. This example illustrates the logical issue and is independent of the fitted parameters of either gravity study. The numerical checks integrate $f(s)$ and $f(s)/(x+s)$ directly and recover the residue and the decomposition \eqref{eq:removed}.
+\begingroup\footnotesize\begin{thebibliography}{9}\setlength{\itemsep}{1pt}
+\bibitem{fehre} Fehre, J., Litim, D. F., Pawlowski, J. M., \& Reichert, M. (2023). Lorentzian quantum gravity and the graviton spectral function. \emph{Physical Review Letters, 130}, 081501. \url{https://doi.org/10.1103/PhysRevLett.130.081501}
+\bibitem{prw} Pawlowski, J. M., Reichert, M., \& Wessely, J. (2026). Self-consistent graviton spectral function in Lorentzian quantum gravity. \emph{Physics Letters B, 880}, 140844. \url{https://doi.org/10.1016/j.physletb.2026.140844}. Detailed equation audit uses the 29 July 2025 preprint PDF, \url{https://arxiv.org/pdf/2507.22169v1}.
+\bibitem{alr} Assant, G., Litim, D. F., \& Reichert, M. (2026, June 17). \emph{Spectral functions of Lorentzian quantum gravity} (arXiv:2606.19321v1). \url{https://doi.org/10.48550/arXiv.2606.19321}
+\bibitem{bett} Bettinelli, D., \& van der Bij, J. J. (2012). Heavy top renormalon contribution to fermion propagators. \emph{Physical Review D, 86}, 045018. \url{https://doi.org/10.1103/PhysRevD.86.045018}
+\bibitem{bergspbs} Berg, C. (2007, January 26).
+\emph{Stieltjes-Pick-Bernstein-Schoenberg and their connection to complete monotonicity}.
+Author manuscript. \url{https://web.math.ku.dk/~berg/manus/castellon.pdf}.
+Published in J. Mateu and E. Porcu (Eds.),
+\emph{Positive Definite Functions: From Schoenberg to Space-Time Challenges}
+(2008), pp. 15--45.
+\bibitem{knorr} Knorr, B. (2026, June 16). \emph{The pole truth: An analytical graviton propagator from Asymptotic Safety} (arXiv:2606.18343). \url{https://arxiv.org/abs/2606.18343}
+\bibitem{ber} Bernland, A., Luger, A., \& Gustafsson, M. (2011). Sum rules and constraints on passive systems. \emph{Journal of Physics A: Mathematical and Theoretical, 44}, 145205. \url{https://doi.org/10.1088/1751-8113/44/14/145205}. Source version used: technical report, revision 1, June 2010, \url{https://lup.lub.lu.se/search/files/6129287/1581317.pdf}.
+\end{thebibliography}\endgroup
+\end{document}

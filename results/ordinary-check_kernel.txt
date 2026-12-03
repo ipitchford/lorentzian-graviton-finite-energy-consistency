@@ -1,0 +1,20 @@
+Python 3.13.5, mpmath 1.3.0, sympy 1.14.0
+Equal-mass graviton numerator: (56*r**2 + 8*r + 11)/6
+Equal-mass ghost numerator:   -40*r**2 + 16*r - 2
+Literal transformed kernel:  -23*t**4/12 - t**2/2 + 9/4
+Doubled transformed kernel:  -4*t**4/3 - 2*t**2 + 5
+Literal continuum magnitude / G_N: 17/20
+Doubled continuum magnitude / G_N: 61/30
+Doubled kernel >= 5/3 for 0 <= r <= 1/4 (exact factorization).
+Doubled UV coefficient of g* s log(s/(g* M_Pl^2)): 5/6
+
+Doubled reading: q, F(q), |closed form - direct quadrature|
+    1.0e-7   4.066666367619072423e-7  2.915e-84
+       0.1     0.3790435959849305956  3.375e-90
+       1.0      2.410468403836778886  0.0
+     100.0      8.623729542941004494  1.964e-89
+   1.0e+10      24.12123218045639404  2.087e-81
+   1.0e+15      33.71533674113649397  1.58e-76
+   1.0e+16      35.63415765196495208  1.524e-76
+   1.0e+25      52.90354584942030504  1.108e-66
+All symbolic and numerical checks passed.
